@@ -23,9 +23,12 @@ A higher gear ratio can increase output torque, but it can also raise reflected 
 
 ## Work to date
 
-- **COMPAct** optimizes four planetary gearbox layouts and generates parametric CAD. We built and tested two 3D-printed designs to measure efficiency, backlash, and torsional stiffness. {% cite singh2025compactcomputationaloptimizationautomated %}
+{% assign compact_key = '11697513' %}
+{% assign gearbox_comparison_key = '10.1145/3787370.3787403' %}
+
+- **COMPAct** optimizes four planetary gearbox layouts and generates parametric CAD. We built and tested two 3D-printed designs to measure efficiency, backlash, and torsional stiffness. {% cite compact_key %}
 - **BiPathCPG** adds a second load path to a compound planetary gearbox. Our prototype was 1.7 times as stiff in torsion and had 32% less backlash than the conventional prototype tested alongside it. {% cite kapa2026bipathcpgnovelloadsharingdesign %}
-- **Single-stage planetary gearboxes.** We compared internal and external arrangements for legged robot actuators. {% cite singh2025comparisonexternalinternalsingle %}
+- **Single-stage planetary gearboxes.** We compared internal and external arrangements for legged robot actuators. {% cite gearbox_comparison_key %}
 - **DTEA** explores an actuator that can switch between series and parallel compliance in real time. {% cite ramesh2026dteadualtopologyelasticactuator %}
 
 ## Future work

@@ -24,8 +24,9 @@ On a physical robot, parts wear, transmissions have play, and some components ar
 ## Work to date
 
 {% assign mirror_descent_key = '9812089' %}
+{% assign stoch3_key = '10.1145/3787370.3787373' %}
 
-- **Stoch 3.** We built a quadruped that uses a chain drive to place the knee actuator near the hip and combines sheet metal with 3D-printed spacers to keep the legs light. We documented the mechanical design and tested the assembled robot. {% cite singh2025chaindrivensandwichleggedquadrupedrobot %}
+- **Stoch 3.** We built a quadruped that uses a chain drive to place the knee actuator near the hip and combines sheet metal with 3D-printed spacers to keep the legs light. We documented the mechanical design and tested the assembled robot. {% cite stoch3_key %}
 - **Locomotion experiments.** In related collaborations, we studied force control with a linear policy for robust quadruped locomotion {% cite force_control_linear_policy %} and used model predictive control to accelerate robot learning {% cite mirror_descent_key %}.
 
 ## Future work
