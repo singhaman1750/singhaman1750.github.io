@@ -1,51 +1,33 @@
 ---
-layout: page
-title: Robot Platforms and Locomotion
-description: Building quadrupeds and the control that makes them robust in hardware
-img: assets/img/publication_preview/stoch_3_diag.png
+layout: research-area
+title: Developing and Building Robots
+research_summary: I build legged robots such as Stoch 3 to test mechanical designs and run locomotion experiments on hardware.
+img: assets/img/research/stoch3-cad-to-robot.png
+img_alt: The Stoch 3 CAD model on the left with a solid arrow pointing to the built quadruped on the right.
 importance: 3
-category: completed research
 related_publications: true
-
-# Cards rendered by _includes/research_projects.liquid
-projects:
-  - title: A Chain-Driven, Sandwich-Legged Quadruped Robot
-    img: assets/img/publication_preview/stoch_3_diag.png
-    description: >
-      TODO: ~45 words. The design and experimental analysis of Stoch 3. Say what the chain drive
-      and sandwich leg structure buy you — inertia, robustness, serviceability — and what the
-      hardware experiments demonstrated.
-    links:
-      paper: https://dl.acm.org/doi/10.1145/3787370.3787373
-      arxiv: "2503.14255"
-      website: https://aman-singh.in/stoch3-design/
-  - title: "Force Control for Robust Quadruped Locomotion"
-    img: assets/img/publication_preview/ICRA_2023_Force_control_linear_policy_stoch3.JPG
-    description: >
-      TODO: ~45 words. A linear policy approach to force control for quadruped locomotion.
-      Explain why a linear policy is worth preferring here, and what robustness it bought on
-      hardware compared to the alternatives.
-    links:
-      paper: https://doi.org/10.1109/ICRA48891.2023.10161080
-  - title: Dynamic Mirror Descent MPC for Accelerating Robot Learning
-    img: assets/img/publication_preview/ICRA_2022.png
-    description: >
-      TODO: ~45 words. Model predictive control built on dynamic mirror descent to speed up
-      robot learning. State the sample-efficiency problem it attacks and the gain it delivered.
-    links:
-      paper: https://doi.org/10.1109/ICRA46639.2022.9812089
 ---
 
-<a class="research-back" href="{{ '/projects/' | relative_url }}">&larr; Back to research themes</a>
+## Overview
 
-<!-- TODO: one framing paragraph, ~60 words. What is this theme and why is it hard? -->
+I build legged robots to test mechanical designs and run locomotion experiments. This work spans the leg structure, transmission, assembly, and the experiments needed to understand how the complete robot behaves.
 
-Design and co-design claims only mean something once a robot survives contact with the floor.
-This theme covers the platforms built to test them — quadrupeds designed for serviceability and
-repeatable experiments — together with the locomotion controllers that run on them. The
-recurring question is which modelling and control choices still hold up once real actuators,
-real compliance, and real impacts are in the loop.
+## Motivation
 
-## Representative Projects
+On a physical robot, parts wear, transmissions have play, and some components are much harder to replace than others. A research platform has to support repeated experiments and make it practical to diagnose problems and try a new design.
 
-{% include research_projects.liquid projects=page.projects %}
+## Goals
+
+- Build platforms with accessible parts and assemblies that can be repaired between experiments.
+- Document design choices and use hardware tests to characterize their trade-offs.
+
+## Work to date
+
+{% assign mirror_descent_key = '9812089' %}
+
+- **Stoch 3.** We built a quadruped that uses a chain drive to place the knee actuator near the hip and combines sheet metal with 3D-printed spacers to keep the legs light. We documented the mechanical design and tested the assembled robot. {% cite singh2025chaindrivensandwichleggedquadrupedrobot %}
+- **Locomotion experiments.** In related collaborations, we studied force control with a linear policy for robust quadruped locomotion {% cite force_control_linear_policy %} and used model predictive control to accelerate robot learning {% cite mirror_descent_key %}.
+
+## Future work
+
+I’d like to develop leg modules that make it easier to swap actuators or transmissions and compare them on the same robot under repeatable conditions.
