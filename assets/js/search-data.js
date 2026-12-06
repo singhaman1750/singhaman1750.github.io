@@ -86,19 +86,19 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-bipathcpg-a-novel-load-sharing-design-architecture-for-compound-planetary-gearboxes-was-accepted-to-ieee-robotics-and-automation-letters-ra-l-project-page",
           title: '🎉 Our paper BiPathCPG: A Novel Load-Sharing Design Architecture for Compound Planetary Gearboxes...',
           description: "",
-          section: "News",},{id: "projects-robot-platforms-and-locomotion",
-          title: 'Robot Platforms and Locomotion',
-          description: "Building quadrupeds and the control that makes them robust in hardware",
+          section: "News",},{id: "projects-developing-and-building-robots",
+          title: 'Developing and Building Robots',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/design_and_development_of_legged_robots/";
-            },},{id: "projects-design-of-optimal-robotic-actuators",
-          title: 'Design of Optimal Robotic Actuators',
-          description: "Computational design of planetary-gearbox actuators for legged robots",
+            },},{id: "projects-optimal-robotic-actuator-design",
+          title: 'Optimal Robotic Actuator Design',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/design_of_optimal_robotic_actuators/";
             },},{id: "projects-co-design-of-legged-robots",
           title: 'Co-Design of Legged Robots',
-          description: "Optimizing morphology and actuation jointly against a target behaviour",
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/optimal_design_of_legged_robots/";
             },},{
